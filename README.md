@@ -1,1 +1,1 @@
-# Portfolio-Stitch-MCP
+# Stitch MCP Project
